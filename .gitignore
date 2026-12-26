@@ -1,0 +1,15 @@
+
+# Ignore all medical image datasets
+/Data/
+
+# Cache
+/cache/
+
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+
+# Generated results
+/outputs/
+
